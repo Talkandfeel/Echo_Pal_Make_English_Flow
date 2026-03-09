@@ -1,0 +1,7 @@
+{
+  "name": "Echo Pal_弱點加強版",
+  "description": "Practice speaking for the TOEIC test with Echo, your friendly AI pal! Have natural conversations, get instant feedback to improve your fluency, and master key vocabulary to ace your exam. Let's make your speaking flow!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
